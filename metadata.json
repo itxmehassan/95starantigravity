@@ -1,0 +1,6 @@
+{
+  "name": "95 Star Chauffeur",
+  "description": "Luxury chauffeur ground transportation booking and planner service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
